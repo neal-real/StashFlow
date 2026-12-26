@@ -9,11 +9,11 @@ using SPTarkov.Server.Core.Models.Spt.Mod;
 using SPTarkov.Server.Core.Models.Eft.Ragfair;
 namespace StashFlow.Reserve;
 public record Metadata : IModMetadata {
-    public string ModGuid {get;init;}="local.stashflow.reserve";
-    public string Name {get;init;}="StashFlow Reserve";
-    public string Author {get;init;}="StashFlow";
+    public string ModGuid {get;init;}="local.spt5.stashflow";
+    public string Name {get;init;}="StashFlowReserve";
+    public string Author {get;init;}="Neal";
     public List<string> Contributors {get;init;}
-    public SemanticVersioning.Version Version {get;init;}=new("0.1.26",false);
+    public SemanticVersioning.Version Version {get;init;}=new("0.1.39",false);
     public SemanticVersioning.Range SptVersion {get;init;}=new("~5.0.0",false);
     public bool HasPrepatcher {get;init;}
     public List<string> Incompatibilities {get;init;}=[];

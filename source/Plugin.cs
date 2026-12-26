@@ -13,7 +13,8 @@ using UnityEngine;
 using UnityEngine.UI;
 using Object=UnityEngine.Object;
 namespace StashFlow;
-[BepInPlugin("local.spt5.stashflow","StashFlow","0.1.38")]
+[BepInPlugin("local.spt5.stashflow","Neal-StashFlow","0.1.39")]
+[BepInDependency("com.sptushonka.core", BepInDependency.DependencyFlags.HardDependency)]
 public sealed class Entry:BasePlugin{
     public static ManualLogSource Logbook;
     public override void Load(){
@@ -32,7 +33,7 @@ public sealed class Entry:BasePlugin{
                 prefix:new HarmonyMethod(typeof(DialogEscape),nameof(DialogEscape.Prefix)));
             Log.LogInfo("SF-DIALOG inventory Escape installed");
         }catch(Exception e){Log.LogError("SF-DIALOG inventory Escape unavailable "+e);}
-        Log.LogInfo("StashFlow 0.1.38 ready | F12 settings registered");
+        Log.LogInfo("StashFlow 0.1.39 ready | F12 settings registered");
     }
 }
 internal static class DialogEscape {
@@ -675,7 +676,7 @@ public sealed class Driver:MonoBehaviour{
         text.fontSize=(int)MathF.Round(17*scale);
         button.fontSize=(int)MathF.Round((Words.English?16:19)*scale);
         GUI.color=new Color(1f,.84f,.49f,1);
-        GUI.Label(R(22,19,707,34),Words.English?"StashFlow 0.1.38    /    Esc or click outside to stop and close":"StashFlow 0.1.38     /     Esc 或点外部关闭，执行中会先停止",text);
+        GUI.Label(R(22,19,707,34),Words.English?"StashFlow 0.1.39    /    Esc or click outside to stop and close":"StashFlow 0.1.39     /     Esc 或点外部关闭，执行中会先停止",text);
         GUI.color=prev;
         if(runner==null&&GUI.Button(R(750,12,110,42),Words.Show("关闭"),button))cmd=5;
         for(int n=0;n<tabRows.Length;n++){

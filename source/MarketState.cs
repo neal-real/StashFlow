@@ -37,7 +37,7 @@ internal static class MarketState {
             }
             try{
                 var snapshot=pending.GetAwaiter().GetResult();
-                if(snapshot?.Ready!=true)throw new Exception("empty prices, check Reserve 0.1.26");
+                if(snapshot?.Ready!=true)throw new Exception("empty prices, check Reserve 0.1.39");
                 Current=snapshot;updated=now;retry=0;
                 Entry.Logbook.LogInfo($"SF-PRICE loaded templates={snapshot.values.Count} presets={snapshot.stock.Count}");
             }catch(Exception e){
