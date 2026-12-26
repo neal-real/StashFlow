@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup>
+<Compile Include="../source/Options.cs;../source/Language.cs;../source/Words.cs" />
+<Reference Include="$(SPTPath)/BepInEx/core/*.dll" Exclude="$(SPTPath)/BepInEx/core/dobby.dll" />
+</ItemGroup></Project>

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><AssemblyName>StashFlow.Reserve</AssemblyName><Version>0.1.26</Version><NuGetAudit>false</NuGetAudit><ImplicitUsings>enable</ImplicitUsings><RuntimeDir Condition="'$(RuntimeDir)'==''">../refs</RuntimeDir></PropertyGroup>
+<ItemGroup><Reference Include="$(RuntimeDir)/SPTarkov.*.dll;$(RuntimeDir)/SemanticVersioning.dll" Private="false"/></ItemGroup>
+</Project>

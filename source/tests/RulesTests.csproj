@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><NuGetAudit>false</NuGetAudit></PropertyGroup>
+<ItemGroup><Compile Remove="gate/**/*.cs;filter/**/*.cs"/><Compile Include="../Rules.cs"/><Compile Include="../Words.cs"/><Compile Include="../DialogInput.cs"/><Compile Include="../Inventory.cs"/><Compile Include="../SaleRules.cs"/><Compile Include="../QuickOffer.cs"/><Compile Include="../CaseData.cs"/><Compile Include="../Exclusions.cs"/><Compile Include="../MarketQuote.cs"/><Compile Include="../Prices.cs"/><Compile Include="../LiveParts.cs"/><Compile Include="../AmmoRules.cs"/></ItemGroup>
+</Project>

@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><Version>0.1.16</Version><NuGetAudit>false</NuGetAudit><ImplicitUsings>enable</ImplicitUsings><RuntimeDir Condition="'$(RuntimeDir)'==''">../refs</RuntimeDir></PropertyGroup>
+<ItemGroup><Reference Include="$(RuntimeDir)/SPTarkov.*.dll;$(RuntimeDir)/SemanticVersioning.dll" Private="true"/><Compile Include="../settlement/Reserve.cs"/><Compile Include="../source/ReserveClient.cs"/></ItemGroup>
+</Project>
